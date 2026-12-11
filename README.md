@@ -1,5 +1,5 @@
 # Portfolio
-About me
+
 Software Development & Engineering
 
 Software developer focused on system-level experimentation, application development, emulation and software engineering.
