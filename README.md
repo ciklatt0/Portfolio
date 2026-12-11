@@ -1,237 +1,101 @@
 # Portfolio
 
-Software Development & Engineering
+# Software Development & Engineering
 
-Software developer focused on system-level experimentation, application development, emulation and software engineering.
+Software developer focused on system-level experimentation, application development, emulation and software engineering
 
-I work on projects involving Android firmware, Linux environments, virtualization, browser extensions and embedded platforms. My main interests are understanding how complex systems work internally and building software around those systems.
+I work on projects involving Android firmware, Linux environments, virtualization, browser extensions and embedded platforms. My main interests are understanding how complex systems work internally and building software around those systems
 
-I enjoy working on technically challenging projects, investigating low-level issues and developing solutions through experimentation and continuous improvement.
+I enjoy working on technically challenging projects, investigating low-level issues and developing solutions through experimentation and continuous improvement
 
-Technical Interests
+---
 
-Operating system internals and system architecture
+## Technical Interests
 
-Android framework and firmware analysis
+My technical interests include operating system internals, Android framework development, firmware analysis, system emulation, virtualization, Linux environments, shell scripting, browser extension development, smart TV applications, software automation and binary analysis
 
-System emulation and virtualization
+## Featured Projects
 
-Linux environments and shell scripting
+### EMUI 9/10 Emulator
 
-Browser extension development
+[View Repository](https://github.com/ciklatt0/EMUI-emulator)
 
-Smart TV application development
+An experimental project focused on running Huawei P30 Lite (EVR-L29) EMUI 9/10 firmware, based on Android 10, in a QEMU environment
 
-Software automation and custom tooling
+The project explores the relationship between Android userspace, firmware partitions, Linux kernel components and Huawei-specific system libraries
 
-Reverse engineering and binary analysis
+The implementation involves QEMU full-system emulation using TCG and AArch64, firmware extraction and partition analysis, GPT disk image generation with 29 partitions, EROFS filesystem handling, partition mounting, APEX module extraction and integration, initramfs configuration, Android initialization, SELinux policy loading and system environment configuration
 
-Featured Projects
+Python and Bash scripts are also used for firmware processing, diagnostics and automation alongside Android native library and Java framework analysis
 
-01. EMUI 9/10 Emulator
+The environment can build firmware disk images, mount system partitions and APEX payloads, load SELinux policies and reach the Android init second stage. Zygote and SystemServer startup are still under investigation
 
-View Repository
+**Status:** Work in Progress
 
-An experimental project focused on running Huawei P30 Lite (EVR-L29) EMUI 9/10 firmware, based on Android 10, in a QEMU environment.
+### Samsung Tizen TV Dashboard
 
-The project explores the relationship between Android userspace, firmware partitions, Linux kernel components and Huawei-specific system libraries.
+[View Repository](https://github.com/ciklatt0/TV-Dashboard-for-Samsung-TV-s)
 
-Technical implementation
+A customizable system information dashboard designed for Samsung Smart TVs running Tizen OS
 
-QEMU full-system emulation using TCG and AArch64.
+The application provides a centralized interface for monitoring TV information, network status and media playback
 
-Firmware extraction and partition analysis.
+Its functionality includes clock and date information, weather information, TV model and system information, network connectivity, input source information, sound controls, background customization, video and music playback and YouTube search functionality
 
-GPT disk image generation with 29 partitions.
+The interface is designed around remote-control navigation and a customizable dashboard experience
 
-EROFS filesystem handling and partition mounting.
+**Technologies:** JavaScript, HTML, CSS, Samsung Tizen
 
-APEX module extraction and integration.
+**Status:** Development Project
 
-Initramfs configuration and Android initialization.
+### Pinterest Downloader
 
-SELinux policy loading and system environment configuration.
+[View Repository](https://github.com/ciklatt0/Pinterest-video-photo-board-downloader)
 
-Python and Bash scripts for firmware processing, diagnostics and automation.
+A Chrome extension designed to simplify downloading Pinterest images and videos in their original or highest available quality
 
-Android native library and Java framework analysis.
+The extension includes image and MP4 video downloading, download buttons directly on Pinterest pins, a popup interface for browsing detected media, individual downloads, Download All functionality and background download handling
 
-Current progress
+It uses Chrome Manifest V3 architecture alongside media request detection, processing and HLS video segment handling
 
-The environment can build the firmware disk image, mount the system partitions and APEX payloads, load SELinux policy and reach the Android init second stage.
+**Technologies:** JavaScript, HTML, CSS, Chrome Extensions API
 
-Zygote and SystemServer startup are still under investigation.
+**Status:** Development Project
 
-Status: Work in Progress
+---
 
-02. Samsung Tizen TV Dashboard
+## Technical Stack
 
-View Repository
+### Programming Languages
 
-A customizable system information dashboard designed for Samsung Smart TVs running Tizen OS.
+JavaScript, Python, Bash, Shell, HTML5 and CSS3
 
-The application provides a centralized interface for monitoring TV information, network status and media playback.
+### Platforms & Environments
 
-Features
+Linux, Windows, Windows Subsystem for Linux, Android, Samsung Tizen and Chromium-based browsers
 
-Clock and date information.
+### System Technologies
 
-Weather information.
+QEMU, AArch64, Android Init, Linux Kernel, EROFS, APEX, Initramfs, SELinux and GPT Partition Tables
 
-TV model and system information.
+### Development Tools
 
-System resource monitoring.
+Visual Studio Code, Git, GitHub, Android NDK, QEMU utilities and Linux command-line tools
 
-Display and panel information.
+---
 
-Network and internet status.
+## Current Focus
 
-HDMI and input source information.
+My current development focus is on understanding Android boot architecture and userspace initialization, exploring firmware structures and system partition layouts, improving system emulation environments, building applications for embedded platforms, developing browser-based tools and writing automation scripts for complex development workflows
 
-Sound information and controls.
+---
 
-Background image and video support.
+## Collaboration & Project Inquiries
 
-Music playback.
+I am interested in software development projects, technical collaboration and challenging engineering problems
 
-YouTube search and playback interface.
+My areas of interest include JavaScript application development, browser extensions, custom automation tools, smart TV applications, Linux scripting and experimental system software
 
-Remote-control navigation.
+**GitHub:** https://github.com/ciklatt0
 
-Customizable dashboard interface.
-
-Technologies: JavaScript, HTML, CSS, Samsung Tizen.
-
-Status: Development Project
-
-03. Pinterest Downloader
-
-View Repository
-
-A Chrome extension designed to simplify downloading Pinterest images and videos in their original or highest available quality.
-
-Features
-
-High-quality image downloading.
-
-MP4 video downloading.
-
-Download buttons directly on Pinterest pins.
-
-Popup interface for browsing detected media.
-
-Individual downloads and Download All functionality.
-
-Chrome Manifest V3 architecture.
-
-Background download handling.
-
-Media request detection and processing.
-
-HLS video segment handling.
-
-Technologies: JavaScript, HTML, CSS, Chrome Extensions API.
-
-Status: Available as a development project.
-
-Technical Stack
-
-Programming Languages
-
-JavaScript
-
-Python
-
-Bash / Shell
-
-HTML5
-
-CSS3
-
-Platforms & Environments
-
-Linux
-
-Windows
-
-Windows Subsystem for Linux (WSL2)
-
-Android
-
-Samsung Tizen
-
-Chromium-based browsers
-
-System Technologies
-
-QEMU
-
-AArch64
-
-Android Init
-
-Linux Kernel
-
-EROFS
-
-APEX
-
-Initramfs
-
-SELinux
-
-GPT Partition Tables
-
-Development Tools
-
-Visual Studio Code
-
-Git
-
-GitHub
-
-Android NDK
-
-QEMU utilities
-
-Linux command-line tools
-
-Current Focus
-
-My current development interests include:
-
-Understanding Android boot architecture and userspace initialization.
-
-Exploring firmware structures and system partition layouts.
-
-Improving system emulation environments.
-
-Building practical applications for embedded platforms.
-
-Developing browser-based tools and extensions.
-
-Writing automation scripts for complex development workflows.
-
-Collaboration & Project Inquiries
-
-Interested in software development projects, technical collaboration and challenging engineering problems.
-
-Areas of interest:
-
-JavaScript application development
-
-Browser extensions
-
-Custom automation tools
-
-Smart TV applications
-
-Linux scripting
-
-Experimental system software
-
-For project inquiries:
-
-GitHub: https://github.com/ciklatt0
-
-Email: YOUR_EMAIL_HERE
+**Email:** tuana.akcay2018@gmail.com
